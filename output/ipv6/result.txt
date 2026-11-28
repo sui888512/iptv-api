@@ -933,6 +933,7 @@ PopC电影,http://tl.061833.xyz/tl/popc
 中天娱乐台,https://hls-gateway.vpstv.net/streams/476996.m3u8
 中天亚洲台,https://cdn.19891230.eu.org/api/Cti-I/index.m3u8
 中天亚洲台,https://hls-gateway.vpstv.net/streams/709543.m3u8
+中天亚洲台,https://epg.pw/stream/be8f735f8310f3f3435e8331072d38ec6957817f35a03ac533e86633699616f2.m3u8
 民视台湾台,https://stream1.freetv.fun/min-shi-tai-wan-6.ctv
 民视台湾台,http://4gtv.cnlive.club/channel/nce5d867/index.m3u8?q=1782639885837
 民视台湾台,https://smart.pendy.dpdns.org/Smart.php?id=ftvtaiwan_twn
@@ -991,6 +992,7 @@ PopC电影,http://tl.061833.xyz/tl/popc
 三立台湾台,https://hls-gateway.vpstv.net/streams/477050.m3u8
 三立都会台,https://hls-gateway.vpstv.net/streams/476232.m3u8
 三立都会台,https://epg.pw/stream/88146d531cab5a517d5e756a2bb39e9b362c87716cc0adf1debc1cb97b3996e9.m3u8
+三立都会台,https://epg.pw/stream/3193c4cbab27252a840957c616b6b0c84df918e87061638d36c0a244b818fd8c.m3u8
 靖天综合台,https://litv.tzh911.qzz.io/litv.php?id=4gtv-4gtv046&token=https://t.me/GPT_858
 靖天综合台,https://hls-gateway.vpstv.net/streams/476259.m3u8
 靖天欢乐台,https://litv.tzh911.qzz.io/litv.php?id=4gtv-4gtv054&token=https://t.me/GPT_858
@@ -1179,7 +1181,9 @@ NewTV惊悚悬疑,http://[2409:8087:2001:20:2800:0:df6e:eb18]/wh7f454c46tw248277
 古天乐,https://live.ottiptv.cc/huya/29982675
 邱淑贞,https://live.metshop.top/huya/11352949
 王晶,https://live.ottiptv.cc/huya/11602058
+杰森·斯坦森,https://yahu.445569.xyz/live/21059588
 喜剧,https://www.goodiptv.club/huya/11352877
+喜剧,https://mursor.ottiptv.cc/yy/55516383
 港片,https://live.metshop.top/huya/11602043
 港片,https://www.goodiptv.club/huya/11602043
 怪兽,https://www.goodiptv.club/huya/21059577
@@ -1421,4 +1425,4 @@ Cartoon Network,https://hls-gateway.vpstv.net/streams/709450.m3u8
 ウェザーニュース,https://weather-live-hls01e.akamaized.net/ade36978-4ad3-48de-91ab-7d6edd0b6388/11ed8ed8ca.ism/manifest(format=m3u8-aapl-v3audio-only=false).m3u8
 
 🕘️更新时间,#genre#
-2026-11-28 11:38:11,https://live.chinacert.cftest5.cn/cnmg/live/608807420
+2026-11-29 02:30:13,https://live.chinacert.cftest5.cn/cnmg/live/608807420
