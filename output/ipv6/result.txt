@@ -813,6 +813,7 @@ TVB娱乐新闻台,https://cdn9.163189.xyz/smt3.1.1.php?id=Tvbentertainment
 民视台湾,http://4gtv.cnlive.club/channel/nce5d867/index.m3u8?q=1782639885837
 民视台湾,https://smart.pendy.dpdns.org/Smart.php?id=ftvtaiwan_twn
 民视台湾,https://hls-gateway.vpstv.net/streams/476244.m3u8
+民视台湾,http://xsmt.ccwu.cc/xsmt/smt.php?id=2033
 澳视澳门,https://cdn6.163189.xyz/163189/asam
 澳视澳门,http://r.jdshipin.com/n2YZI
 澳视澳门,http://cdn6.163189.xyz/163189/asam
@@ -935,10 +936,12 @@ PopC电影,http://tl.061833.xyz/tl/popc
 中天亚洲台,https://cdn.19891230.eu.org/api/Cti-I/index.m3u8
 中天亚洲台,https://hls-gateway.vpstv.net/streams/709543.m3u8
 中天亚洲台,https://epg.pw/stream/be8f735f8310f3f3435e8331072d38ec6957817f35a03ac533e86633699616f2.m3u8
+中天亚洲台,http://xsmt.ccwu.cc/xsmt/smt.php?id=1967
 民视台湾台,https://stream1.freetv.fun/min-shi-tai-wan-6.ctv
 民视台湾台,http://4gtv.cnlive.club/channel/nce5d867/index.m3u8?q=1782639885837
 民视台湾台,https://smart.pendy.dpdns.org/Smart.php?id=ftvtaiwan_twn
 民视台湾台,https://hls-gateway.vpstv.net/streams/476244.m3u8
+民视台湾台,http://xsmt.ccwu.cc/xsmt/smt.php?id=2033
 民视第一台,https://smart.pendy.dpdns.org/Smart.php?id=lunghuajingdian_twn
 民视第一台,https://hls-gateway.vpstv.net/streams/476243.m3u8
 民视第一台,https://stream1.freetv.fun/min-shi-di-yi-2.ctv
@@ -994,6 +997,7 @@ PopC电影,http://tl.061833.xyz/tl/popc
 三立都会台,https://hls-gateway.vpstv.net/streams/476232.m3u8
 三立都会台,https://epg.pw/stream/88146d531cab5a517d5e756a2bb39e9b362c87716cc0adf1debc1cb97b3996e9.m3u8
 三立都会台,https://epg.pw/stream/3193c4cbab27252a840957c616b6b0c84df918e87061638d36c0a244b818fd8c.m3u8
+三立都会台,http://xsmt.ccwu.cc/xsmt/smt.php?id=2026
 靖天综合台,https://litv.tzh911.qzz.io/litv.php?id=4gtv-4gtv046&token=https://t.me/GPT_858
 靖天综合台,https://hls-gateway.vpstv.net/streams/476259.m3u8
 靖天欢乐台,https://litv.tzh911.qzz.io/litv.php?id=4gtv-4gtv054&token=https://t.me/GPT_858
@@ -1146,6 +1150,7 @@ NewTV惊悚悬疑,http://[2409:8087:2001:20:2800:0:df6e:eb18]/wh7f454c46tw248277
 龙祥电影,https://smt.858.qzz.io/Smart.php?id=lungxiangtime_twn
 龙祥电影,http://api.mytv666.top/api/qwt.php?t=香港频道&id=龙祥电影
 龙祥电影,https://epg.pw/stream/2b3cd7837810fc1db41fef2ff391b68aecffb09d57febe61d20bde39187865e7.m3u8
+龙祥电影,http://epg.pw/stream/2b3cd7837810fc1db41fef2ff391b68aecffb09d57febe61d20bde39187865e7.m3u8
 东森洋片,https://smt.1678520.xyz/163189/cd69d6ff4e8217c7
 东森洋片,https://cdn.19891230.eu.org/api/ET-Foreign-Movie-Channel/index.m3u8
 东森洋片,https://stream1.freetv.fun/dong-sen-yang-pian-3.m3u8
@@ -1426,4 +1431,4 @@ Cartoon Network,https://hls-gateway.vpstv.net/streams/709450.m3u8
 ウェザーニュース,https://weather-live-hls01e.akamaized.net/ade36978-4ad3-48de-91ab-7d6edd0b6388/11ed8ed8ca.ism/manifest(format=m3u8-aapl-v3audio-only=false).m3u8
 
 🕘️更新时间,#genre#
-2026-12-06 10:44:43,https://live.chinacert.cftest5.cn/cnmg/live/608807420
+2026-12-07 03:08:55,https://live.chinacert.cftest5.cn/cnmg/live/608807420
