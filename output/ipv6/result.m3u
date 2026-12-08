@@ -1845,6 +1845,8 @@ https://hls-gateway.vpstv.net/streams/476243.m3u8
 https://stream1.freetv.fun/min-shi-di-yi-2.ctv
 #EXTINF:-1 tvg-id="222" tvg-name="民视影剧台" tvg-logo="https://www.xn--rgv465a.top/tvlogo/民视影剧台.png" group-title="🌊港·澳",民视影剧台
 https://cdn12.178.indevs.in/163189/73d93f1c22fa91d7
+#EXTINF:-1 tvg-id="222" tvg-name="民视影剧台" tvg-logo="https://www.xn--rgv465a.top/tvlogo/民视影剧台.png" group-title="🌊港·澳",民视影剧台
+https://hrtv.118138.xyz/hr/5rCR6KeG5b2x5Ymn.m3u8
 #EXTINF:-1 tvg-id="223" tvg-name="民视旅游台" tvg-logo="https://www.xn--rgv465a.top/tvlogo/民视旅游台.png" group-title="🌊港·澳",民视旅游台
 https://hls-gateway.vpstv.net/streams/476240.m3u8
 #EXTINF:-1 tvg-id="224" tvg-name="东森综合台" tvg-logo="https://www.xn--rgv465a.top/tvlogo/东森综合台.png" group-title="🌊港·澳",东森综合台
@@ -1933,6 +1935,8 @@ https://hls-gateway.vpstv.net/streams/477063.m3u8
 https://hls-gateway.vpstv.net/streams/477069.m3u8
 #EXTINF:-1 tvg-id="236" tvg-name="八大综合台" tvg-logo="https://www.xn--rgv465a.top/tvlogo/八大综合台.png" group-title="🌊港·澳",八大综合台
 https://stream1.freetv.fun/ba-da-zong-he-1.m3u8
+#EXTINF:-1 tvg-id="236" tvg-name="八大综合台" tvg-logo="https://www.xn--rgv465a.top/tvlogo/八大综合台.png" group-title="🌊港·澳",八大综合台
+https://hrtv.118138.xyz/hr/5YWr5aSn57u85ZCI.m3u8
 #EXTINF:-1 tvg-id="237" tvg-name="八大戏剧台" tvg-logo="https://www.xn--rgv465a.top/tvlogo/八大戏剧台.png" group-title="🌊港·澳",八大戏剧台
 https://hls-gateway.vpstv.net/streams/488934.m3u8
 #EXTINF:-1 tvg-id="238" tvg-name="八大娱乐台" tvg-logo="https://www.xn--rgv465a.top/tvlogo/八大娱乐台.png" group-title="🌊港·澳",八大娱乐台
@@ -2791,5 +2795,5 @@ https://hls-gateway.vpstv.net/streams/709254.m3u8
 https://hls-gateway.vpstv.net/streams/709450.m3u8
 #EXTINF:-1 tvg-id="424" tvg-name="ウェザーニュース" tvg-logo="https://www.xn--rgv465a.top/tvlogo/ウェザーニュース.png" group-title="日本频道",ウェザーニュース
 https://weather-live-hls01e.akamaized.net/ade36978-4ad3-48de-91ab-7d6edd0b6388/11ed8ed8ca.ism/manifest(format=m3u8-aapl-v3audio-only=false).m3u8
-#EXTINF:-1 tvg-id="1" tvg-name="CCTV-1" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-1.png" group-title="🕘️更新时间",2026-12-08 15:30:18
+#EXTINF:-1 tvg-id="1" tvg-name="CCTV-1" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-1.png" group-title="🕘️更新时间",2026-12-09 06:17:02
 https://live.chinacert.cftest5.cn/cnmg/live/608807420
