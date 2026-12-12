@@ -994,6 +994,7 @@ PopC电影,http://tl.061833.xyz/tl/popc
 八大综合台,https://hrtv.118138.xyz/hr/5YWr5aSn57u85ZCI.m3u8
 八大戏剧台,https://hls-gateway.vpstv.net/streams/488934.m3u8
 八大娱乐台,https://hls-gateway.vpstv.net/streams/477064.m3u8
+八大娱乐台,https://hrtv.118138.xyz/hr/5YWr5aSn5aix5LmQ.m3u8
 三立台湾台,https://stream1.freetv.fun/san-li-tai-wan-1.ctv
 三立台湾台,https://hls-gateway.vpstv.net/streams/477050.m3u8
 三立综合台,https://hrtv.118138.xyz/hr/5LiJ56uL57u85ZCI.m3u8
@@ -1434,4 +1435,4 @@ Cartoon Network,https://hls-gateway.vpstv.net/streams/709450.m3u8
 ウェザーニュース,https://weather-live-hls01e.akamaized.net/ade36978-4ad3-48de-91ab-7d6edd0b6388/11ed8ed8ca.ism/manifest(format=m3u8-aapl-v3audio-only=false).m3u8
 
 🕘️更新时间,#genre#
-2026-12-11 19:18:29,https://live.chinacert.cftest5.cn/cnmg/live/608807420
+2026-12-12 11:31:02,https://live.chinacert.cftest5.cn/cnmg/live/608807420
