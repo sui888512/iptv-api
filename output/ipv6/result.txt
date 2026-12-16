@@ -593,6 +593,7 @@ CETV-4,http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225783/index.m3u8
 厦门卫视,http://[2409:8087:7001:20:3::3]:80/dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226219/index.m3u8
 厦门卫视,https://epg.pw/stream/aa65dd411565991ace44f9e5934bd018fdd52122e052d471a363b6ee839e1079.ctv
 厦门卫视,http://ott.mobaibox.com/PLTV/3/224/3221226996/index.m3u8
+厦门卫视,http://go.kdsvip.top/ysp/xmws
 福州少儿,http://live.zohi.tv/video/s10001-fztv-4/index.m3u8
 福州生活,http://live.zohi.tv:80/video/s10001-fztv-3/index.m3u8
 龙岩公共,http://731200.xyz:9999/udp/239.255.40.160:8208
@@ -965,6 +966,7 @@ PopC电影,http://tl.061833.xyz/tl/popc
 东森洋片台,https://smt.858.qzz.io/Smart.php?id=ettvwestern
 东森幼幼台,https://hls-gateway.vpstv.net/streams/476246.m3u8
 东森幼幼台,https://epg.pw/stream/de717f629316508933939cc9d90e62b3a86d6377aff1ca390e1717e68c960eb4.m3u8
+东森幼幼台,https://iptv.yang-1989.xyz/tw/gp368x.m3u8
 东森财经新闻台,https://hls-gateway.vpstv.net/streams/477062.m3u8
 东森财经新闻台,https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV03.m3u8
 纬来综合台,https://hls-gateway.vpstv.net/streams/477086.m3u8
@@ -977,6 +979,7 @@ PopC电影,http://tl.061833.xyz/tl/popc
 纬来日本台,https://cdn.19891230.eu.org/api/VL-Japan/index.m3u8
 纬来日本台,https://iptv.852851.xyz/l/KoBvOCQsWhYqqkSDo4dL2CmMUlkn68T1iRLkYg8Df7VcHk_dURBVttldXowoNlgB/index.m3u8
 纬来日本台,https://hls-gateway.vpstv.net/streams/477039.m3u8
+纬来日本台,https://iptv.yang-1989.xyz/tw/4rkp8b.m3u8
 纬来育乐台,https://hls-gateway.vpstv.net/streams/477081.m3u8
 纬来育乐台,https://live.catvod.com/live.php?id=videolandyule
 纬来育乐台,https://live.catvod.com/live.php?id=videolandmax
@@ -1318,6 +1321,7 @@ CN卡通,https://stream1.freetv.fun/cnqia-tong-3.ctv
 哆啦A梦,https://live.ottiptv.cc/huya/11601963
 哆啦A梦,https://lbds.us.ci/11601963
 哆啦A梦,https://live.metshop.top/huya/11601963
+哆啦A梦,https://huyazhibo.de5.net/?id=11601963
 
 🏛经典剧场,#genre#
 笑傲江湖,https://live.ottiptv.cc/huya/26355790
@@ -1438,4 +1442,4 @@ Cartoon Network,https://hls-gateway.vpstv.net/streams/709450.m3u8
 ウェザーニュース,https://weather-live-hls01e.akamaized.net/ade36978-4ad3-48de-91ab-7d6edd0b6388/11ed8ed8ca.ism/manifest(format=m3u8-aapl-v3audio-only=false).m3u8
 
 🕘️更新时间,#genre#
-2026-12-15 23:39:31,https://live.chinacert.cftest5.cn/cnmg/live/608807420
+2026-12-16 13:08:27,https://live.chinacert.cftest5.cn/cnmg/live/608807420

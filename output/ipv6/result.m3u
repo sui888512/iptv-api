@@ -1147,6 +1147,8 @@ http://[2409:8087:7001:20:3::3]:80/dbiptv.sn.chinamobile.com/PLTV/88888890/224/3
 https://epg.pw/stream/aa65dd411565991ace44f9e5934bd018fdd52122e052d471a363b6ee839e1079.ctv
 #EXTINF:-1 tvg-id="129" tvg-name="厦门卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/厦门卫视.png" group-title="☘️福建频道",厦门卫视
 http://ott.mobaibox.com/PLTV/3/224/3221226996/index.m3u8
+#EXTINF:-1 tvg-id="129" tvg-name="厦门卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/厦门卫视.png" group-title="☘️福建频道",厦门卫视
+http://go.kdsvip.top/ysp/xmws
 #EXTINF:-1 tvg-id="130" tvg-name="福州少儿" tvg-logo="https://www.xn--rgv465a.top/tvlogo/福州少儿.png" group-title="☘️福建频道",福州少儿
 http://live.zohi.tv/video/s10001-fztv-4/index.m3u8
 #EXTINF:-1 tvg-id="131" tvg-name="福州生活" tvg-logo="https://www.xn--rgv465a.top/tvlogo/福州生活.png" group-title="☘️福建频道",福州生活
@@ -1883,6 +1885,8 @@ https://smt.858.qzz.io/Smart.php?id=ettvwestern
 https://hls-gateway.vpstv.net/streams/476246.m3u8
 #EXTINF:-1 tvg-id="228" tvg-name="东森幼幼台" tvg-logo="https://www.xn--rgv465a.top/tvlogo/东森幼幼台.png" group-title="🌊港·澳",东森幼幼台
 https://epg.pw/stream/de717f629316508933939cc9d90e62b3a86d6377aff1ca390e1717e68c960eb4.m3u8
+#EXTINF:-1 tvg-id="228" tvg-name="东森幼幼台" tvg-logo="https://www.xn--rgv465a.top/tvlogo/东森幼幼台.png" group-title="🌊港·澳",东森幼幼台
+https://iptv.yang-1989.xyz/tw/gp368x.m3u8
 #EXTINF:-1 tvg-id="229" tvg-name="东森财经新闻台" tvg-logo="https://www.xn--rgv465a.top/tvlogo/东森财经新闻台.png" group-title="🌊港·澳",东森财经新闻台
 https://hls-gateway.vpstv.net/streams/477062.m3u8
 #EXTINF:-1 tvg-id="229" tvg-name="东森财经新闻台" tvg-logo="https://www.xn--rgv465a.top/tvlogo/东森财经新闻台.png" group-title="🌊港·澳",东森财经新闻台
@@ -1907,6 +1911,8 @@ https://cdn.19891230.eu.org/api/VL-Japan/index.m3u8
 https://iptv.852851.xyz/l/KoBvOCQsWhYqqkSDo4dL2CmMUlkn68T1iRLkYg8Df7VcHk_dURBVttldXowoNlgB/index.m3u8
 #EXTINF:-1 tvg-id="232" tvg-name="纬来日本台" tvg-logo="https://www.xn--rgv465a.top/tvlogo/纬来日本台.png" group-title="🌊港·澳",纬来日本台
 https://hls-gateway.vpstv.net/streams/477039.m3u8
+#EXTINF:-1 tvg-id="232" tvg-name="纬来日本台" tvg-logo="https://www.xn--rgv465a.top/tvlogo/纬来日本台.png" group-title="🌊港·澳",纬来日本台
+https://iptv.yang-1989.xyz/tw/4rkp8b.m3u8
 #EXTINF:-1 tvg-id="233" tvg-name="纬来育乐台" tvg-logo="https://www.xn--rgv465a.top/tvlogo/纬来育乐台.png" group-title="🌊港·澳",纬来育乐台
 https://hls-gateway.vpstv.net/streams/477081.m3u8
 #EXTINF:-1 tvg-id="233" tvg-name="纬来育乐台" tvg-logo="https://www.xn--rgv465a.top/tvlogo/纬来育乐台.png" group-title="🌊港·澳",纬来育乐台
@@ -2577,6 +2583,8 @@ https://live.ottiptv.cc/huya/11601963
 https://lbds.us.ci/11601963
 #EXTINF:-1 tvg-id="364" tvg-name="哆啦A梦" tvg-logo="https://www.xn--rgv465a.top/tvlogo/哆啦A梦.png" group-title="🪁动画频道",哆啦A梦
 https://live.metshop.top/huya/11601963
+#EXTINF:-1 tvg-id="364" tvg-name="哆啦A梦" tvg-logo="https://www.xn--rgv465a.top/tvlogo/哆啦A梦.png" group-title="🪁动画频道",哆啦A梦
+https://huyazhibo.de5.net/?id=11601963
 #EXTINF:-1 tvg-id="365" tvg-name="笑傲江湖" tvg-logo="https://www.xn--rgv465a.top/tvlogo/笑傲江湖.png" group-title="🏛经典剧场",笑傲江湖
 https://live.ottiptv.cc/huya/26355790
 #EXTINF:-1 tvg-id="365" tvg-name="笑傲江湖" tvg-logo="https://www.xn--rgv465a.top/tvlogo/笑傲江湖.png" group-title="🏛经典剧场",笑傲江湖
@@ -2805,5 +2813,5 @@ https://hls-gateway.vpstv.net/streams/709254.m3u8
 https://hls-gateway.vpstv.net/streams/709450.m3u8
 #EXTINF:-1 tvg-id="425" tvg-name="ウェザーニュース" tvg-logo="https://www.xn--rgv465a.top/tvlogo/ウェザーニュース.png" group-title="日本频道",ウェザーニュース
 https://weather-live-hls01e.akamaized.net/ade36978-4ad3-48de-91ab-7d6edd0b6388/11ed8ed8ca.ism/manifest(format=m3u8-aapl-v3audio-only=false).m3u8
-#EXTINF:-1 tvg-id="1" tvg-name="CCTV-1" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-1.png" group-title="🕘️更新时间",2026-12-15 23:39:31
+#EXTINF:-1 tvg-id="1" tvg-name="CCTV-1" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-1.png" group-title="🕘️更新时间",2026-12-16 13:08:27
 https://live.chinacert.cftest5.cn/cnmg/live/608807420
