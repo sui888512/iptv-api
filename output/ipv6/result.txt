@@ -515,6 +515,7 @@ CETV-4,http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225783/index.m3u8
 湖南国际,https://stream1.freetv.fun/hu-nan-guo-ji-2.ctv
 湖南国际,https://stream1.freetv.fun/hu-nan-guo-ji-4.ctv
 湖南国际,http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk3NTc3MjUyJnV1aWQ9ZmQ3OGMwODQzNzBiNDc5NWFkOTc4YjBkMDdlNTMwMzMmcz05N2VlMGIwMjk0N2I5ZTRjNmE3MzdjN2RhOTNlYzgyMyZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA
+湖南国际,http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk3NjYzNjUzJnV1aWQ9ZmJhZDIxNTA5YmY4NDUxOTgzMjliMjdjMzYxOTE4MmMmcz0xMTM3NjAzZDlhYTI0OGM3ZGUxOGJlMzI0ZTJmMzk2OSZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA
 湖南公共,https://stream1.freetv.fun/hu-nan-gong-gong-7.m3u8
 湖南公共,https://stream1.freetv.fun/hu-nan-gong-gong-5.ctv
 湖南公共,https://stream1.freetv.fun/hu-nan-gong-gong-2.ctv
@@ -932,8 +933,10 @@ ViuTV6,https://cdn.qd.je/163189.php?id=viu6
 PopC电影,http://tl.061833.xyz/tl/popc
 台视综合台,https://hls-gateway.vpstv.net/streams/708885.m3u8
 中视菁采台,https://hls-gateway.vpstv.net/streams/476260.m3u8
+中视菁采台,http://ktpremium.world:2095/live/80996723/20332/684837.ts
 中天综合台,https://cdn.19891230.eu.org/api/Cti-K/index.m3u8
 中天综合台,https://hls-gateway.vpstv.net/streams/477084.m3u8
+中天综合台,http://ktpremium.world:2095/live/80996723/20332/1003299.ts
 中天娱乐台,https://cdn.19891230.eu.org/api/Cti-E/index.m3u8
 中天娱乐台,https://hls-gateway.vpstv.net/streams/476996.m3u8
 中天娱乐台,https://hrtv.118138.xyz/hr/5Lit5aSp5aix5LmQ.m3u8
@@ -941,6 +944,7 @@ PopC电影,http://tl.061833.xyz/tl/popc
 中天亚洲台,https://hls-gateway.vpstv.net/streams/709543.m3u8
 中天亚洲台,https://epg.pw/stream/be8f735f8310f3f3435e8331072d38ec6957817f35a03ac533e86633699616f2.m3u8
 中天亚洲台,http://xsmt.ccwu.cc/xsmt/smt.php?id=1967
+中天亚洲台,http://ktpremium.world:2095/live/80996723/20332/25987.ts
 民视台湾台,https://stream1.freetv.fun/min-shi-tai-wan-6.ctv
 民视台湾台,http://4gtv.cnlive.club/channel/nce5d867/index.m3u8?q=1782639885837
 民视台湾台,https://smart.pendy.dpdns.org/Smart.php?id=ftvtaiwan_twn
@@ -1009,6 +1013,7 @@ PopC电影,http://tl.061833.xyz/tl/popc
 三立都会台,https://epg.pw/stream/88146d531cab5a517d5e756a2bb39e9b362c87716cc0adf1debc1cb97b3996e9.m3u8
 三立都会台,https://epg.pw/stream/3193c4cbab27252a840957c616b6b0c84df918e87061638d36c0a244b818fd8c.m3u8
 三立都会台,http://xsmt.ccwu.cc/xsmt/smt.php?id=2026
+三立都会台,http://ktpremium.world:2095/live/80996723/20332/1003300.ts
 靖天综合台,https://litv.tzh911.qzz.io/litv.php?id=4gtv-4gtv046&token=https://t.me/GPT_858
 靖天综合台,https://hls-gateway.vpstv.net/streams/476259.m3u8
 靖天综合台,https://hrtv.118138.xyz/hr/6Z2W5aSp57u85ZCI.m3u8
@@ -1018,6 +1023,7 @@ PopC电影,http://tl.061833.xyz/tl/popc
 靖天戏剧台,https://litv.tzh911.qzz.io/litv.php?id=4gtv-4gtv058&token=https://t.me/GPT_858
 靖天戏剧台,http://breezy-audrie-zspace-7524863c.koyeb.app/vipsir?token=leifeng&id=4gtv-4gtv058
 靖天戏剧台,https://tmxk.pp.ua/litv.php?token=tmxk&id=4gtv-4gtv058
+靖天戏剧台,http://ktpremium.world:2095/live/80996723/20332/918600.ts
 靖天卡通台,https://litv.tzh911.qzz.io/litv.php?id=4gtv-4gtv044&token=https://t.me/GPT_858
 靖天卡通台,https://hls-gateway.vpstv.net/streams/476249.m3u8
 靖天资讯台,https://litv.tzh911.qzz.io/litv.php?id=4gtv-4gtv065&token=https://t.me/GPT_858
@@ -1034,6 +1040,7 @@ PopC电影,http://tl.061833.xyz/tl/popc
 客家电视台,https://hls-gateway.vpstv.net/streams/476229.m3u8
 人间卫视,https://hls-gateway.vpstv.net/streams/488957.m3u8
 人间卫视,https://epg.pw/stream/c843b988ac87546902dabf26d4d392d7634457129be943bc962b6940738e4133.m3u8
+人间卫视,http://ktpremium.world:2095/live/80996723/20332/900860.ts
 龙祥电影台,https://smt.858.qzz.io/Smart.php?id=lungxiangtime_twn
 龙华电影台,https://cdn8.163189.xyz/163189/lhdy
 龙华电影台,http://cdn8.163189.xyz/163189/lhdy
@@ -1453,4 +1460,4 @@ Cartoon Network,https://hls-gateway.vpstv.net/streams/709450.m3u8
 ウェザーニュース,https://weather-live-hls01e.akamaized.net/ade36978-4ad3-48de-91ab-7d6edd0b6388/11ed8ed8ca.ism/manifest(format=m3u8-aapl-v3audio-only=false).m3u8
 
 🕘️更新时间,#genre#
-2026-12-19 08:23:42,https://live.chinacert.cftest5.cn/cnmg/live/608807420
+2026-12-19 23:41:04,https://live.chinacert.cftest5.cn/cnmg/live/608807420

@@ -1003,6 +1003,8 @@ https://stream1.freetv.fun/hu-nan-guo-ji-2.ctv
 https://stream1.freetv.fun/hu-nan-guo-ji-4.ctv
 #EXTINF:-1 tvg-id="105" tvg-name="湖南国际" tvg-logo="https://www.xn--rgv465a.top/tvlogo/湖南国际.png" group-title="☘️湖南频道",湖南国际
 http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk3NTc3MjUyJnV1aWQ9ZmQ3OGMwODQzNzBiNDc5NWFkOTc4YjBkMDdlNTMwMzMmcz05N2VlMGIwMjk0N2I5ZTRjNmE3MzdjN2RhOTNlYzgyMyZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA
+#EXTINF:-1 tvg-id="105" tvg-name="湖南国际" tvg-logo="https://www.xn--rgv465a.top/tvlogo/湖南国际.png" group-title="☘️湖南频道",湖南国际
+http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk3NjYzNjUzJnV1aWQ9ZmJhZDIxNTA5YmY4NDUxOTgzMjliMjdjMzYxOTE4MmMmcz0xMTM3NjAzZDlhYTI0OGM3ZGUxOGJlMzI0ZTJmMzk2OSZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA
 #EXTINF:-1 tvg-id="106" tvg-name="湖南公共" tvg-logo="https://www.xn--rgv465a.top/tvlogo/湖南公共.png" group-title="☘️湖南频道",湖南公共
 https://stream1.freetv.fun/hu-nan-gong-gong-7.m3u8
 #EXTINF:-1 tvg-id="106" tvg-name="湖南公共" tvg-logo="https://www.xn--rgv465a.top/tvlogo/湖南公共.png" group-title="☘️湖南频道",湖南公共
@@ -1817,10 +1819,14 @@ http://tl.061833.xyz/tl/popc
 https://hls-gateway.vpstv.net/streams/708885.m3u8
 #EXTINF:-1 tvg-id="216" tvg-name="中视菁采台" tvg-logo="https://www.xn--rgv465a.top/tvlogo/中视菁采台.png" group-title="🌊港·澳",中视菁采台
 https://hls-gateway.vpstv.net/streams/476260.m3u8
+#EXTINF:-1 tvg-id="216" tvg-name="中视菁采台" tvg-logo="https://www.xn--rgv465a.top/tvlogo/中视菁采台.png" group-title="🌊港·澳",中视菁采台
+http://ktpremium.world:2095/live/80996723/20332/684837.ts
 #EXTINF:-1 tvg-id="217" tvg-name="中天综合台" tvg-logo="https://www.xn--rgv465a.top/tvlogo/中天综合台.png" group-title="🌊港·澳",中天综合台
 https://cdn.19891230.eu.org/api/Cti-K/index.m3u8
 #EXTINF:-1 tvg-id="217" tvg-name="中天综合台" tvg-logo="https://www.xn--rgv465a.top/tvlogo/中天综合台.png" group-title="🌊港·澳",中天综合台
 https://hls-gateway.vpstv.net/streams/477084.m3u8
+#EXTINF:-1 tvg-id="217" tvg-name="中天综合台" tvg-logo="https://www.xn--rgv465a.top/tvlogo/中天综合台.png" group-title="🌊港·澳",中天综合台
+http://ktpremium.world:2095/live/80996723/20332/1003299.ts
 #EXTINF:-1 tvg-id="218" tvg-name="中天娱乐台" tvg-logo="https://www.xn--rgv465a.top/tvlogo/中天娱乐台.png" group-title="🌊港·澳",中天娱乐台
 https://cdn.19891230.eu.org/api/Cti-E/index.m3u8
 #EXTINF:-1 tvg-id="218" tvg-name="中天娱乐台" tvg-logo="https://www.xn--rgv465a.top/tvlogo/中天娱乐台.png" group-title="🌊港·澳",中天娱乐台
@@ -1835,6 +1841,8 @@ https://hls-gateway.vpstv.net/streams/709543.m3u8
 https://epg.pw/stream/be8f735f8310f3f3435e8331072d38ec6957817f35a03ac533e86633699616f2.m3u8
 #EXTINF:-1 tvg-id="219" tvg-name="中天亚洲台" tvg-logo="https://www.xn--rgv465a.top/tvlogo/中天亚洲台.png" group-title="🌊港·澳",中天亚洲台
 http://xsmt.ccwu.cc/xsmt/smt.php?id=1967
+#EXTINF:-1 tvg-id="219" tvg-name="中天亚洲台" tvg-logo="https://www.xn--rgv465a.top/tvlogo/中天亚洲台.png" group-title="🌊港·澳",中天亚洲台
+http://ktpremium.world:2095/live/80996723/20332/25987.ts
 #EXTINF:-1 tvg-id="220" tvg-name="民视台湾台" tvg-logo="https://www.xn--rgv465a.top/tvlogo/民视台湾台.png" group-title="🌊港·澳",民视台湾台
 https://stream1.freetv.fun/min-shi-tai-wan-6.ctv
 #EXTINF:-1 tvg-id="220" tvg-name="民视台湾台" tvg-logo="https://www.xn--rgv465a.top/tvlogo/民视台湾台.png" group-title="🌊港·澳",民视台湾台
@@ -1971,6 +1979,8 @@ https://epg.pw/stream/88146d531cab5a517d5e756a2bb39e9b362c87716cc0adf1debc1cb97b
 https://epg.pw/stream/3193c4cbab27252a840957c616b6b0c84df918e87061638d36c0a244b818fd8c.m3u8
 #EXTINF:-1 tvg-id="241" tvg-name="三立都会台" tvg-logo="https://www.xn--rgv465a.top/tvlogo/三立都会台.png" group-title="🌊港·澳",三立都会台
 http://xsmt.ccwu.cc/xsmt/smt.php?id=2026
+#EXTINF:-1 tvg-id="241" tvg-name="三立都会台" tvg-logo="https://www.xn--rgv465a.top/tvlogo/三立都会台.png" group-title="🌊港·澳",三立都会台
+http://ktpremium.world:2095/live/80996723/20332/1003300.ts
 #EXTINF:-1 tvg-id="242" tvg-name="靖天综合台" tvg-logo="https://www.xn--rgv465a.top/tvlogo/靖天综合台.png" group-title="🌊港·澳",靖天综合台
 https://litv.tzh911.qzz.io/litv.php?id=4gtv-4gtv046&token=https://t.me/GPT_858
 #EXTINF:-1 tvg-id="242" tvg-name="靖天综合台" tvg-logo="https://www.xn--rgv465a.top/tvlogo/靖天综合台.png" group-title="🌊港·澳",靖天综合台
@@ -1989,6 +1999,8 @@ https://litv.tzh911.qzz.io/litv.php?id=4gtv-4gtv058&token=https://t.me/GPT_858
 http://breezy-audrie-zspace-7524863c.koyeb.app/vipsir?token=leifeng&id=4gtv-4gtv058
 #EXTINF:-1 tvg-id="244" tvg-name="靖天戏剧台" tvg-logo="https://www.xn--rgv465a.top/tvlogo/靖天戏剧台.png" group-title="🌊港·澳",靖天戏剧台
 https://tmxk.pp.ua/litv.php?token=tmxk&id=4gtv-4gtv058
+#EXTINF:-1 tvg-id="244" tvg-name="靖天戏剧台" tvg-logo="https://www.xn--rgv465a.top/tvlogo/靖天戏剧台.png" group-title="🌊港·澳",靖天戏剧台
+http://ktpremium.world:2095/live/80996723/20332/918600.ts
 #EXTINF:-1 tvg-id="245" tvg-name="靖天卡通台" tvg-logo="https://www.xn--rgv465a.top/tvlogo/靖天卡通台.png" group-title="🌊港·澳",靖天卡通台
 https://litv.tzh911.qzz.io/litv.php?id=4gtv-4gtv044&token=https://t.me/GPT_858
 #EXTINF:-1 tvg-id="245" tvg-name="靖天卡通台" tvg-logo="https://www.xn--rgv465a.top/tvlogo/靖天卡通台.png" group-title="🌊港·澳",靖天卡通台
@@ -2021,6 +2033,8 @@ https://hls-gateway.vpstv.net/streams/476229.m3u8
 https://hls-gateway.vpstv.net/streams/488957.m3u8
 #EXTINF:-1 tvg-id="253" tvg-name="人间卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/人间卫视.png" group-title="🌊港·澳",人间卫视
 https://epg.pw/stream/c843b988ac87546902dabf26d4d392d7634457129be943bc962b6940738e4133.m3u8
+#EXTINF:-1 tvg-id="253" tvg-name="人间卫视" tvg-logo="https://www.xn--rgv465a.top/tvlogo/人间卫视.png" group-title="🌊港·澳",人间卫视
+http://ktpremium.world:2095/live/80996723/20332/900860.ts
 #EXTINF:-1 tvg-id="254" tvg-name="龙祥电影台" tvg-logo="https://www.xn--rgv465a.top/tvlogo/龙祥电影台.png" group-title="🌊港·澳",龙祥电影台
 https://smt.858.qzz.io/Smart.php?id=lungxiangtime_twn
 #EXTINF:-1 tvg-id="255" tvg-name="龙华电影台" tvg-logo="https://www.xn--rgv465a.top/tvlogo/龙华电影台.png" group-title="🌊港·澳",龙华电影台
@@ -2835,5 +2849,5 @@ https://hls-gateway.vpstv.net/streams/709254.m3u8
 https://hls-gateway.vpstv.net/streams/709450.m3u8
 #EXTINF:-1 tvg-id="427" tvg-name="ウェザーニュース" tvg-logo="https://www.xn--rgv465a.top/tvlogo/ウェザーニュース.png" group-title="日本频道",ウェザーニュース
 https://weather-live-hls01e.akamaized.net/ade36978-4ad3-48de-91ab-7d6edd0b6388/11ed8ed8ca.ism/manifest(format=m3u8-aapl-v3audio-only=false).m3u8
-#EXTINF:-1 tvg-id="1" tvg-name="CCTV-1" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-1.png" group-title="🕘️更新时间",2026-12-19 08:23:42
+#EXTINF:-1 tvg-id="1" tvg-name="CCTV-1" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-1.png" group-title="🕘️更新时间",2026-12-19 23:41:04
 https://live.chinacert.cftest5.cn/cnmg/live/608807420
